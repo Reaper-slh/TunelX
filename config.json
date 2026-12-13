@@ -1,1 +1,85 @@
-GET / HTTP/1.1[crlf]Host: tunelx.sbs[crlf][crlf]
+{
+  "Version": 19,
+  "PainelConecta5G": false,
+  "ReleaseNotes": "Feliz natal",
+  "UrlUpdate": "https://raw.githubusercontent.com/Reaper-slh/TunelX/refs/heads/main/config.json",
+  "Sms": "",
+  "logoonline": "",
+  "fundoonline": "",
+  "banneRodapeOnline": "",
+  "fundoDoLogOnline": "",
+  "EmailFeedback": "",
+  "UrlContato": "",
+  "UrlTermos": "",
+  "CheckUser": "false",
+  "ModderLinkWhatsapp": "",
+  "ModderLinkTelegram": "",
+  "ModderCorCaixaServ": "#293747",
+  "ModderCorCaixaPay": "#293747",
+  "ModderCorCaixaCentral": "#293747",
+  "ModderCorCaixaConexao": "#293747",
+  "ModderCorCaixaRegistro": "#293747",
+  "ModderCorCaixaFerramentas": "#293747",
+  "ModderCorCaixaUsuario": "#293747",
+  "ModderCorCaixaSenha": "#293747",
+  "ModderCorBotaoIniciar": "#293747",
+  "ModderCorBotaoLog": "#293747",
+  "ModderCorBotaoConfig": "#293747",
+  "DnsPrimario": "",
+  "DnsSecundario": "",
+  "Udp": [
+    {
+      "Porta": "7300"
+    }
+  ],
+  "Servers": [
+    {
+      "Name": "Local SSH fixtures",
+      "TYPE": "free",
+      "FLAG": "br.png",
+      "ServerIP": "127.0.0.1",
+      "CheckUser": "",
+      "ServerPort": "18323",
+      "SSLPort": "443",
+      "USER": "",
+      "PASS": ""
+    }
+  ],
+  "Networks": [
+    {
+      "Name": "BHTTP xx9",
+      "FLAG": "vivo",
+      "Payload": "Get",
+      "SNI": "",
+      "TlsIP": "",
+      "ProxyIP": "127.0.0.1",
+      "ProxyPort": "18321",
+      "SlowChave": "",
+      "SlowNameServer": "",
+      "SlowDns": "",
+      "Info": "BHTTP",
+      "BhttpHost": "177.52.151.20",
+      "BhttpPort": 80,
+      "BhttpDownloadSlots": 16,
+      "BhttpUploadSlots": 8
+    },
+    {
+      "Name": "SSH_XHTTP X9",
+      "FLAG": "vivo",
+      "Payload": "",
+      "SNI": "",
+      "TlsIP": "",
+      "ProxyIP": "127.0.0.1",
+      "ProxyPort": "18321",
+      "SlowChave": "",
+      "SlowNameServer": "",
+      "SlowDns": "",
+      "Info": "SSH_XHTTP",
+      "XhttpProxyHosts": "webportals.cachefly.net",
+      "XhttpProxyPort": 443,
+      "XhttpHost": "rickccw17.cachefly.net",
+      "XhttpSni": "webportals.cachefly.net"
+    }
+  ],
+  "modded_by": "forjad0"
+}
